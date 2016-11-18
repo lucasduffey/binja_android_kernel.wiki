@@ -26,4 +26,4 @@ extern "C" {
 
 # how is plugin loaded?
 * shared object?
-* plugin.json?? - how do you load C++ plugins?
+* plugin.json?? - how do you load C++ plugins? installers?
