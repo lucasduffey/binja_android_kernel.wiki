@@ -26,3 +26,4 @@ extern "C" {
 
 # how is plugin loaded?
 * shared object?
+* plugin.json?? - what does this do?
