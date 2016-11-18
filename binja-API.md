@@ -23,3 +23,6 @@ extern "C" {
 	}
 }
 ```
+
+# how is plugin loaded?
+* shared object?
