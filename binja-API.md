@@ -27,6 +27,14 @@ extern "C" {
 # how is plugin loaded?
 * shared object?
 * plugin.json?? - how do you load C++ plugins? For now you need ctypes AFAIK.
+
+ctypes
+```
+http://karuppuswamy.com/wordpress/2012/01/28/how-to-use-c-library-in-python-generating-python-wrappers-for-c-library/
+```
+
+
+official binja
 ```
 how are C++ plugins loaded? In plugin.json - do you have to make an "installer" point to compiled shared object? Or does it just load all shared objects in the directory?
 
