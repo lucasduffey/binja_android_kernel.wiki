@@ -26,7 +26,7 @@ extern "C" {
 
 # how is plugin loaded?
 * shared object?
-* plugin.json?? - how do you load C++ plugins? installers?
+* plugin.json?? - how do you load C++ plugins? For now you need ctypes AFAIK.
 ```
 how are C++ plugins loaded? In plugin.json - do you have to make an "installer" point to compiled shared object? Or does it just load all shared objects in the directory?
 
