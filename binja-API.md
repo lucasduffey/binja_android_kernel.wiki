@@ -27,3 +27,9 @@ extern "C" {
 # how is plugin loaded?
 * shared object?
 * plugin.json?? - how do you load C++ plugins? installers?
+```
+how are C++ plugins loaded? In plugin.json - do you have to make an "installer" point to compiled shared object? Or does it just load all shared objects in the directory?
+
+jordan	[8:42 AM]  
+It just loads the `.so`, `.dll`, or `.dylib` from the plugins folder.Only the python plugins are loaded from a subfolder for now.
+```
