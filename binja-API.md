@@ -36,7 +36,9 @@ http://karuppuswamy.com/wordpress/2012/01/28/how-to-use-c-library-in-python-gene
 
 official binja
 ```
-how are C++ plugins loaded? In plugin.json - do you have to make an "installer" point to compiled shared object? Or does it just load all shared objects in the directory?
+how are C++ plugins loaded? No support in plugin.json yet. 
+
+Ctypes and/or symlink is best bet right now.
 
 jordan	[8:42 AM]  
 It just loads the `.so`, `.dll`, or `.dylib` from the plugins folder.Only the python plugins are loaded from a subfolder for now.
